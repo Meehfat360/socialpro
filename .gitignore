@@ -1,0 +1,18 @@
+# Dependencies (installed by Heroku on deploy)
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build output (built by Heroku heroku-postbuild)
+client/dist/
+
+# Environment secrets — NEVER commit this
+.env
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.local
+uploads/
